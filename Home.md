@@ -2,4 +2,10 @@
 
 Hello we are Yemanja Miller and Marc Ferrer, two students in design engineering at Elisava, this is the GitHub we have created to share our project with you. Here you can find all the necessary information regarding our Arduino Project. The aim of this project is to apply all of our programming knowledge and use it in order to create an interactive object with arduino. 
 
-The project will be divided in three steps. Firts of all the ideation phase, followed by the programming (creation of the code) and the prototype building. 
+The project will be divided in three steps. Firts of all the ideation phase, followed by the programming (creation of the code) and the prototype building.
+
+
+***
+ 
+
+[Ideas proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Ideas-proposal)
