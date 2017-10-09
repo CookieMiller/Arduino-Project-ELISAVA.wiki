@@ -22,4 +22,4 @@ This is more an artistic project. The principle is easy, the installation is com
 Another more artistic project would be to use neon tubes to create a word. Using the same concept as a digital clock, but using neon tubes for each bar, one letter at a time with a screen that shows all the letters together at the end. 
 
 - **Robotic arm:**
-And last but not least, create a robotic arm controlled by an app on you're phone. 
+And last but not least, create a robotic arm controlled by an app on your phone. 
