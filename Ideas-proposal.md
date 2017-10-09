@@ -1,0 +1,1 @@
+Here you can find all off the ideas that we had for this project. Some are 
