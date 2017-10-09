@@ -7,5 +7,6 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 ***
  
+In this page you can find all of our inicial ideas for this project and a small description to help you knew understand them. 
 
 [Ideas proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Ideas-proposal)
