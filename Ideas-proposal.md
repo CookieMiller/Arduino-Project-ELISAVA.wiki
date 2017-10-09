@@ -1,4 +1,4 @@
-In this page you can find all the ideas that we had for this project. Every idea will be shortly explained in order for you to understand it better: 
+On this page you can find all the ideas that we had for this project. Every idea will be shortly explained in order for you to understand it better: 
 
 - **Snooze pillow:**
 For those whose really hard to get out of bed in the morning, this pillow works as an alarm clock by vibrating in order to wake you up, you can set the time up via you're phone.  
