@@ -12,3 +12,6 @@ In this page you can find all of our inicial ideas for this project and a small 
 [Ideas proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Ideas-proposal)
 
 ***
+
+Here you can find the idea we finally selected and some more details about it. 
+
