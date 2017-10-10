@@ -15,3 +15,4 @@ In this page you can find all of our inicial ideas for this project and a small 
 
 Here you can find the idea we finally selected and some more details about it. 
 
+[Selected Idea](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Selected-idea)
