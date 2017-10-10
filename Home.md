@@ -6,19 +6,22 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 
 ***
- 
-In this page you can find all of our inicial ideas for this project and a small description to help you understand them. 
+**Inspiration Phase:**
+- In this page you can find all of our inicial ideas for this project and a small description to help you understand them. 
 
 [Ideas proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Ideas-proposal)
 
-***
 
-Here you can find the idea we finally selected and some more details about it. 
+- Here you can find the idea we finally selected and some more details about it. 
 
 [Selected Idea](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Selected-idea)
 
 ***
+**Ideation Phase:**
 
-In this page you can find all the necessary material to the proper realization of the project. 
+- In this page you can find all the necessary material to the proper realization of the project. 
 
 [Requested Material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Requested-Material)
+
+***
+**Implementation Phase:**
