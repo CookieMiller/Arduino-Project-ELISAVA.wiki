@@ -16,3 +16,9 @@ In this page you can find all of our inicial ideas for this project and a small 
 Here you can find the idea we finally selected and some more details about it. 
 
 [Selected Idea](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Selected-idea)
+
+***
+
+In this page you can find all the necessary material to the proper realization of the project. 
+
+[Requested Material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Requested-Material)
