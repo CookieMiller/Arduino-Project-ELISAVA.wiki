@@ -1,4 +1,6 @@
-For 10 units you'll need: 
+For realizing this project (10 units) we are going to need:
+
+Electronic material:
 
 20  Battery CR2032 [buy](https://es.aliexpress.com/af/cr-2032.html?SearchText=cr+2032&ltype=wholesale&d=y&tc=main&blanktest=0&initiative_id=SB_20171011061111&origin=n&catId=0&isViewCP=y)
 
@@ -13,3 +15,7 @@ For 10 units you'll need:
 For the structure - PCB board [buy](https://es.aliexpress.com/store/product/5cm-7cm-5-7CM-Universal-board-Experimental-Plate-Circuirt-PCB-Hole-Bread-Board-Breadboard-100PCS-LOT/610196_1869430461.html?ws_ab_test=searchweb0_0,searchweb201602_5_10152_10065_10151_10068_10344_10345_10342_10343_10340_10341_10307_10301_5600020_10303_10060_10155_10154_10056_10055_10054_10059_10534_10533_10532_100031_10099_10338_10103_10102_5590020_10109_10052_10053_10142_10107_10050_10051_10084_10083_5370020_10080_10082_10081_10110_10111_10176_10112_10113_10114_10312_10313_10314_10184_10078_10079_10073,searchweb201603_1,ppcSwitch_7&btsid=295b0336-6b02-4b27-a77a-965eaed43374&algo_expid=d8669eac-e2b9-4a6d-a69d-6b3ebb54ae32-17&algo_pvid=d8669eac-e2b9-4a6d-a69d-6b3ebb54ae32)
 
 10  Buzzer [buy](https://es.aliexpress.com/store/product/10PCS-Lot-5V-Mini-Magnetic-Active-Buzzer-Alarm-Ringer-Black-INGT-9-6mm-New-Wholesale-Electronic/1815642_32494345211.html?ws_ab_test=searchweb0_0,searchweb201602_5_10152_10065_10151_10068_10344_10345_10342_10343_10340_10341_10307_10301_5600020_10303_10060_10155_10154_10056_10055_10054_10059_10534_10533_10532_100031_10099_10338_10103_10102_5590020_10109_10052_10053_10142_10107_10050_10051_10084_10083_5370020_10080_10082_10081_10110_10111_10176_10112_10113_10114_10312_10313_10314_10184_10078_10079_10073,searchweb201603_1,ppcSwitch_7&btsid=fbd524e9-5369-4a57-bb99-7486ef68e495&algo_expid=062f1502-f4cf-42df-99d7-a0ee51fda1bf-11&algo_pvid=062f1502-f4cf-42df-99d7-a0ee51fda1bf)
+
+Model material: 
+
+By clicking on "buy" you will be redirected to Aliexpress.com where you can buy all the electronic material requested. 
