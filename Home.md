@@ -21,7 +21,7 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 - In this page you can find all the necessary material to the proper realization of the project. 
 
-[Requested Material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Requested-Material)
+[Requested material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/3.Requested-Material)
 
 ***
 **Implementation Phase:**
