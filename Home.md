@@ -25,3 +25,8 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 ***
 **Implementation Phase:**
+
+
+***
+
+[Conclusion](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/9.-Conclusion)
