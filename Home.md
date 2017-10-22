@@ -33,3 +33,4 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 [Project's Future](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/10.-Project's-Future)
 
+[References](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/11.-References)
