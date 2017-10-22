@@ -23,18 +23,20 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 [Requested material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/3.-Requested-Material)
 
+- [Flawchart](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/4.-Flawchart)
+
+- Here you can see all the different ideas we had for the shape of the little units.
+
+[Sketches](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/5.-Sketches)
+
+
 ***
+
 **Implementation Phase:**
 
 - In this page you can find out how a unit is made on the inside, and what it is composed of. 
 
-[Description: Single Unit](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Description:-Single-unit)
-
-- [Flawchart](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Flawchart)
-
-- Here you can see all the different ideas we had for the shape of the little units.
-
-[Sketches](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Sketches)
+[Description: Single Unit](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/6.-Description:-Single-unit)
 
 ***
 
