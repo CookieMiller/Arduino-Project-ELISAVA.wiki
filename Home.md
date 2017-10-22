@@ -38,6 +38,12 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 [Description: Single Unit](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/6.-Description:-Single-unit)
 
+- Here you can find all the required codes to program your Arduino and the others components. 
+
+[Arduino Code](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/7.-Arduino-Code)
+
+- By clicking in the following link you will be redirected to the video presentation of the project
+
 ***
 
 [Conclusion](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/9.-Conclusion)
