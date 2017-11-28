@@ -23,7 +23,7 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 [Requested material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/3.-Requested-Material)
 
-- [Flawchart](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/4.-Flawchart)
+- [Flawchart & Electrical Schema](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/4.-Flawchart-&-Electric-Schema)
 
 - Here you can see all the different ideas we had for the shape of the little units.
 
