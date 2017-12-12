@@ -1,3 +1,5 @@
+## [HOME](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/Home)
+
 ## **INSPIRATION PHASE**
 
 [Ideas Proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/1.-Ideas-proposal)
