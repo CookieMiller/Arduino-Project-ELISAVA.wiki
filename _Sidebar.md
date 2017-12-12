@@ -1,4 +1,4 @@
-**INSPIRATION PHASE**
+## **INSPIRATION PHASE**
 
 [Ideas Proposal](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/1.-Ideas-proposal)
 
@@ -6,7 +6,7 @@
 
 ***
 
-**IDEATION PHASE**
+## **IDEATION PHASE**
 
 [Requested Material](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/3.-Requested-Material)
 
@@ -16,7 +16,7 @@
 
 ***
 
-**IMPLEMENTATION PHASE**
+## **IMPLEMENTATION PHASE**
 
 [Description of a Single Unit](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/6.-Description:-Single-unit)
 
