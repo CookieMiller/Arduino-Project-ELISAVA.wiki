@@ -24,7 +24,7 @@
 
 [Arduino Code](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/7.-Arduino-Code)
 
-[Video](eeee)
+[Video](https://vimeo.com/246940638)
 
 [Pictures of the Project](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/8.-Pictures-of-the-project)
 
