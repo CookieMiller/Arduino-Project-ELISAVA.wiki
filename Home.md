@@ -44,7 +44,7 @@ The project will be divided in three steps. Firts of all the ideation phase, fol
 
 [Arduino Code](https://github.com/CookieMiller/Arduino-Project-ELISAVA/wiki/7.-Arduino-Code)
 
-- By clicking in the following [link](https://vimeo.com/246940638) you will be redirected to the video presentation of the project
+- By clicking in the following [link](https://vimeo.com/246990047) you will be redirected to the video presentation of the project
 
 - Here you can find some pictures of the project and the prototype. 
 
